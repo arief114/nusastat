@@ -1,8 +1,8 @@
 # NusaStat — Portal Statistik Indonesia
 
-[![Competition](https://make.fun/badge/best-national-statistics-site-20261126-0539/competition.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![Rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/arief114/nusastat/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
-[![Reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/arief114/nusastat/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![Rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/arief114/nusastat/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![Reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/arief114/nusastat/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
 An original national statistics portal for Indonesia, built as plain static
 files. It runs offline in a desktop or phone browser from `app/` alone —
